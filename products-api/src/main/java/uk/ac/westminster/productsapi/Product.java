@@ -1,6 +1,6 @@
 package uk.ac.westminster.productsapi;
 
-public class Product {
+public abstract class Product {
 
 	private Long id;
 	private String name;
@@ -14,9 +14,8 @@ public class Product {
 		this.price = price;
 	}
 
-	public String getSummary() {
-		return getName() + " — £" + getPrice();
-	}
+	// no body - every subclass has to give its own summary
+	public abstract String getSummary();
 
 	public Long getId() { return id; }
 	public String getName() { return name; }
